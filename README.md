@@ -1,6 +1,6 @@
 # Slang Half-Life — how long does a slang term live?
 
-[![tests](https://github.com/GalacticChill/slang-half-life/actions/workflows/tests.yml/badge.svg)](https://github.com/GalacticChill/slang-half-life/actions/workflows/tests.yml)
+[![tests](https://github.com/etiennepemalafleur/slang-half-life/actions/workflows/tests.yml/badge.svg)](https://github.com/etiennepemalafleur/slang-half-life/actions/workflows/tests.yml)
 [![python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -8,7 +8,7 @@ In March 2023, the Wiktionary entry for **rizz** was looked up 120,741 times. Wi
 three months its lookups had halved, and today they sit at about 1% of the peak.
 That's a whole life cycle (rise, peak, fade) in one word.
 
-**[Explore every term on the dashboard →](https://galacticchill.github.io/slang-half-life/)**
+**[Explore every term on the dashboard →](https://etiennepemalafleur.github.io/slang-half-life/)**
 
 The dashboard is also an app: on your phone, open it and choose **Add to Home Screen**
 (iPhone: Share → Add to Home Screen; Android: ⋮ → Install app). It opens full-screen,
@@ -62,7 +62,7 @@ own. The earliest era is thin, too: the pageview data starts in mid-2015, and ma
 So the honest answer is: **probably not in a way this data can confirm.** I set the
 tests up before seeing their results and didn't go looking for a version that came
 out significant. Trying things until one works is the same trap my
-[honest-backtester](https://github.com/GalacticChill/honest-backtester) is built to
+[honest-backtester](https://github.com/etiennepemalafleur/honest-backtester) is built to
 catch.
 
 ## 2. Three ways a slang term lives
@@ -190,7 +190,7 @@ slang-half-life --check-terms     # check every term still has a Wiktionary entr
 slang-half-life --export-site     # also write docs/latest.json for the dashboard
 ```
 
-The [dashboard](https://galacticchill.github.io/slang-half-life/) is a single static
+The [dashboard](https://etiennepemalafleur.github.io/slang-half-life/) is a single static
 page in `docs/` (no libraries) that reads `docs/latest.json`, so the site and this
 README always show the same numbers.
 

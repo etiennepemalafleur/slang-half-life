@@ -9,7 +9,7 @@ description = "How long does a slang term live? Measuring the rise, peak, and de
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "GalacticChill" }]
+authors = [{ name = "etiennepemalafleur" }]
 keywords = ["data-science", "time-series", "survival-analysis", "slang", "language", "wiktionary"]
 dependencies = [
     "numpy>=1.24",
